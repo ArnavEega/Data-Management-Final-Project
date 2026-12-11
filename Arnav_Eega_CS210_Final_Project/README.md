@@ -21,6 +21,3 @@ My SQLite database and creation SQL script are located in database/. My notebook
 
 The results directory includes tables summarizing metrics and statistics generated during evaluations, alongside the execution log files generated throughout. The figures/ directory contains six saved plots. Within this experiment, my grouped splitting approach uses a random state of 42. For both untrimmed and trimmed models, five-fold cross-validation was applied via grouping. However, my trimmed models utilize an untouched holdout dataset.
 
-## Report & Acknowledgements
-
-The Final_Report_Draft.pdf file is composed of seven pages of analysis summaries and explanations, rather than the actual final report document. As stated in the guidelines, all content must be original, including citations of tools utilized wherever applicable.
