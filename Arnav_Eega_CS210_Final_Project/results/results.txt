@@ -1,0 +1,55 @@
+agency mismatch 0
+
+agencies 26
+investments 6716
+projects 5684
+integrity ('ok',)
+
+stats 3489 560 25 2002 2026
+count     3489.000000
+mean        20.235227
+std       1486.728834
+min       -100.000000
+1%        -100.000000
+5%         -70.960262
+50%          0.000000
+95%         10.229050
+99%         57.838531
+max      87774.200000
+Name: overrun, dtype: float64
+outcomes 382 2131 976
+            log_budget  duration   overrun
+log_budget    1.000000  0.372213 -0.079950
+duration      0.372213  1.000000 -0.067661
+overrun      -0.079950 -0.067661  1.000000
+
+                             agencyName    n  mean_overrun  over_budget_pct
+              Department of Agriculture 1132     -7.734608         1.060071
+Department of Health and Human Services  463     -1.723220         9.935205
+        Department of Homeland Security  229     -8.574545         9.606987
+                 Department of Commerce  220     -5.930242        30.454545
+             Department of the Treasury  191     -2.662619        29.842932
+           Department of Transportation  176    -13.145361        15.909091
+        General Services Administration  159     -4.807297         8.176101
+        Environmental Protection Agency  140      9.338014        22.142857
+                                   projectName  plannedCost  actualCost      overrun
+X-Civil Rights Cold Case Collection Web Portal       0.3600  316.347120 87774.200000
+              FY24 Non-Development - DW-SFTIES       0.2600    3.932521  1412.508077
+                              FY23 SDWIS State       0.1000    1.277245  1177.245000
+                              FY24 SDWIS State       0.1000    0.701188   601.188000
+                           PM NAERM FY24 Q3-Q4       0.0017    0.011607   582.764706
+
+split 2848 641
+train max 87774.2 test max 44.79545454545455
+training caps -100.0 69.3785566221576
+
+            model                scenario       MAE       RMSE         R2     CV_MAE
+    Mean baseline                     Raw 34.594236  42.788888  -1.791179  68.000697
+    Mean baseline Clipped training target 13.615366  25.667517  -0.004369        NaN
+  Median baseline                     Raw  9.918331  26.756960  -0.091438  42.897190
+  Median baseline Clipped training target  9.918331  26.756960  -0.091438        NaN
+Linear regression                     Raw 71.970564 239.098718 -86.152562 135.056706
+Linear regression Clipped training target 13.370453  25.235244   0.029176        NaN
+    Random forest                     Raw 21.154008 185.131181 -51.249821  54.807782
+    Random forest Clipped training target 12.985461  25.800011  -0.014765        NaN
+
